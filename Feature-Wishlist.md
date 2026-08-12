@@ -5,4 +5,6 @@ Welcome to the infinite-runner wiki!
 * score, based on distance
 * ability to restart at game over
 * pits/gaps/divisions between "ground" units.
-* ground visual to show motion 
+* ground visual to show motion
+* variable speed. increase to create some dynamic difficulty, a-la canabalt running.
+* obstacle that can reduce speed, a-la canabalt trip
